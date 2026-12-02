@@ -131,7 +131,6 @@ html{-webkit-text-size-adjust:100%}
 
 @media (max-width:900px){
   .prices-grid{grid-template-columns:1fr}
-  .age-grid{grid-template-columns:1fr 1fr !important}
   .why-grid{grid-template-columns:1fr !important;gap:2rem !important}
 }
 
@@ -191,7 +190,6 @@ html{-webkit-text-size-adjust:100%}
   .prog-icon{font-size:1.8rem}
   .prog-title{font-size:1.4rem}
   .prog-desc{font-size:0.85rem}
-  .age-grid > div{padding:1.25rem 1rem !important}
 
   /* Yöntem */
   .step{padding:1.4rem 1.1rem;gap:1rem}
@@ -223,7 +221,6 @@ html{-webkit-text-size-adjust:100%}
 }
 
 @media (max-width:380px){
-  .age-grid{grid-template-columns:1fr !important}
   .hero-right{height:320px}
 }
 </style>
@@ -236,6 +233,7 @@ html{-webkit-text-size-adjust:100%}
     <button class="nav-btn" onclick="showTab('programlar')">Programlar</button>
     <button class="nav-btn" onclick="showTab('neden')">Neden Biz?</button>
     <button class="nav-btn" onclick="showTab('yontem')">Yöntem</button>
+    <button class="nav-btn" onclick="showTab('felsefem')">Felsefem</button>
     <button class="nav-btn" onclick="showTab('fiyatlar')">Fiyatlar</button>
 
   </div>
@@ -384,33 +382,6 @@ html{-webkit-text-size-adjust:100%}
         </div>
       </div>
     </div>
-
-    <div style="margin-top:4rem">
-      <div class="section-label">Yaş Grupları</div>
-      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#fff;margin-bottom:2rem;letter-spacing:0.03em">Seviyene Göre Antrenman</h3>
-      <div class="age-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#1a1a1a;border:1px solid #1a1a1a">
-        <div style="background:#0d0d0d;padding:2rem">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#F5A623;margin-bottom:0.5rem">6–9</div>
-          <div style="font-size:0.75rem;color:#555;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem">Başlangıç</div>
-          <div style="font-size:0.78rem;color:#444;line-height:1.6">Hareket eğitimi, top alışkanlığı ve oyun sevgisi</div>
-        </div>
-        <div style="background:#0d0d0d;padding:2rem">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#F5A623;margin-bottom:0.5rem">9–12</div>
-          <div style="font-size:0.75rem;color:#555;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem">Gelişim</div>
-          <div style="font-size:0.78rem;color:#444;line-height:1.6">Temel beceriler, pozisyon eğitimi</div>
-        </div>
-        <div style="background:#0d0d0d;padding:2rem">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#F5A623;margin-bottom:0.5rem">12–16</div>
-          <div style="font-size:0.75rem;color:#555;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem">Rekabet</div>
-          <div style="font-size:0.78rem;color:#444;line-height:1.6">Oyun zekası, taktik ve fiziksel performans</div>
-        </div>
-        <div style="background:#0d0d0d;padding:2rem">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#F5A623;margin-bottom:0.5rem">16+</div>
-          <div style="font-size:0.75rem;color:#555;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.75rem">İleri</div>
-          <div style="font-size:0.78rem;color:#444;line-height:1.6">Üst düzey teknik, spesifik güçlendirme</div>
-        </div>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -433,7 +404,12 @@ html{-webkit-text-size-adjust:100%}
         <div class="step-num">04</div><div class="step-body"><div class="step-title">Geri Bildirim & İzleme</div>
         <div class="step-desc">Gelişim düzenli olarak takip edilir, plan güncellenir. Aile ile iletişim ve sporcu motivasyonu sürece dahildir.</div></div></div>
     </div>
+  </div>
+</div>
 
+<!-- FELSEFEM -->
+<div class="tab" id="tab-felsefem">
+  <div class="section">
     <div class="philosophy">
       <div class="phil-header">
         <div>
